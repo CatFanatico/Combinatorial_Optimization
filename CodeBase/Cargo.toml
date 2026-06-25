@@ -1,0 +1,13 @@
+[package]
+name = "bpp_fuzzy"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rand = "0.8"
+
+# Compilar SIEMPRE en release para los experimentos:
+#   cargo build --release
+#   ./target/release/bpp_fuzzy
+[profile.release]
+opt-level = 3
